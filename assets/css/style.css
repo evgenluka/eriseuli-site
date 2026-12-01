@@ -438,8 +438,8 @@ p { margin: 0 0 1em; }
   display: block;
   width: auto;
   height: auto;
-  max-width: 66%;
-  max-height: 66%;
+  max-width: 84%;
+  max-height: 84%;
   object-fit: contain;
   object-position: center;
   opacity: 0.96;
