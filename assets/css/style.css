@@ -433,6 +433,21 @@ p { margin: 0 0 1em; }
 }
 .hero__figure svg { width: 62%; height: auto; opacity: 0.92; filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5)); }
 
+/* эмблема на первом экране вместо SVG-рисунка */
+.hero__figure img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 66%;
+  max-height: 66%;
+  object-fit: contain;
+  object-position: center;
+  opacity: 0.96;
+  filter:
+    drop-shadow(0 0 26px rgba(168, 85, 247, 0.38))
+    drop-shadow(0 22px 44px rgba(0, 0, 0, 0.55));
+}
+
 .hero__float {
   position: absolute;
   z-index: 3;
